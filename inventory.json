@@ -34,7 +34,7 @@
     {
       "name": "HUB新橋銀座口店",
       "status": {
-        "アクリルスタンド\n二階堂 大和": "販売中",
+        "アクリルスタンド\n二階堂 大和": "SOLD OUT",
         "アクリルスタンド\n十 龍之介": "販売中",
         "アクリルスタンド\n百": "SOLD OUT",
         "アクリルスタンド\n御堂 虎於": "販売中",
@@ -372,6 +372,6 @@
       }
     }
   ],
-  "lastUpdated": "2026/12/12 19:03",
+  "lastUpdated": "2026/12/12 19:43",
   "backUrl": "https://pubhub.xsrv.jp/index.php/idolishseven_hub"
 }
